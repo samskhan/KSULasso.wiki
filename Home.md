@@ -4,7 +4,7 @@ This repo is for our ksu 2019 senior project where we write packages for the alg
 
 ### **Without Simple Parallel Programming:**
 
-Step 1:  214  /  214 \n
+Step 1:  214  /  214 <br /> 
 Estimated Completion: 2019-02-08 04:05:35
 Percent Complete: 100 %
 Time Passed: 12970 Seconds 
